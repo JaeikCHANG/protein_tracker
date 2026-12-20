@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T09:10:00+09:00",
+  "lastUpdated": "2026-12-20T09:20:00+09:00",
   "products": {
     "now-sports-wpi-5lb-unflavored": {
       "brand": "NOW Sports",
@@ -11,13 +11,13 @@
       "servings": 81,
       "source": "Coupang(cowlr 트래커)",
       "url": "https://www.cowlr.kr/protein/78",
-      "lastSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-20",
       "lastSeenPrice25g": 1781,
       "lastSeenFinalPrice": 144250,
       "lastAlertedDate": null,
       "lastAlertedPrice25g": null,
       "certification": "GMP(다나와 상품정보 명시 확인). Informed Sport - We Test You Trust 인증 배지는 오늘도 텍스트로 직접 검출 안 됨(이미지 배지 형태로 추정, 확인 보류)",
-      "note": "[12-19] cowlr 12-19 08:30 쿠팡 무맛 2.27kg 144,250원(81회·25g) 🔴 = 25g당 1781원(전일 1,816). 알림 없음 || 이전: [12-18] cowlr 12-18 08:45 쿠팡 무맛 2.27kg 147,090원(81회·25g, 동일) 🔴 = 25g당 1816원(전일 1,816). 알림 없음"
+      "note": "[12-20] cowlr 12-20 09:04 쿠팡 무맛 2.27kg 144,250원(동일, 81회·25g) 🔴 = 25g당 1781원(전일 1,781). 알림 없음 || 이전: [12-19] cowlr 12-19 08:30 쿠팡 무맛 2.27kg 144,250원(81회·25g) 🔴 = 25g당 1781원(전일 1,816). 알림 없음"
     },
     "dymatize-elite-5lb-richchocolate": {
       "brand": "Dymatize",
@@ -27,15 +27,15 @@
       "servingPowderG": 34,
       "servingProteinG": 25,
       "servings": 67,
-      "source": "쿠팡(cowlr.kr 26.12.12 08:52)",
+      "source": "쿠팡(cowlr.kr 26.12.20 08:56)",
       "url": "https://www.cowlr.kr/protein/135",
-      "lastSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-20",
       "lastSeenPrice25g": 1780,
-      "lastSeenFinalPrice": 119260,
+      "lastSeenFinalPrice": 119280,
       "lastAlertedDate": null,
       "lastAlertedPrice25g": null,
       "certification": "Informed-Choice(Trusted by Sport) — 250+ 금지약물 검사, choice.wetestyoutrust.com 등재 이력 확인(오늘은 상품페이지 자체에 배지 미표시, 레지스트리 재조회는 안 함)",
-      "note": "[12-19] cowlr 12-19 08:24 쿠팡 고메바닐라 2.3kg 119,260원(67회·25g) 🔴 = 25g당 1780원(전일 1,793). 알림 없음 || 이전: [12-18] cowlr 12-18 09:01 쿠팡 고메바닐라 2.3kg 120,150원(67회·25g) 🔴 = 25g당 1793원(전일 1,841). 알림 없음"
+      "note": "[12-20] cowlr 12-20 08:56 쿠팡 고메바닐라 2.3kg 119,280원(67회·25g) 🔴 = 25g당 1780원(전일 1,780). 알림 없음 || 이전: [12-19] cowlr 12-19 08:24 쿠팡 고메바닐라 2.3kg 119,260원(67회·25g) 🔴 = 25g당 1780원(전일 1,793). 알림 없음"
     },
     "nutricost-wpc-5lb-unflavored": {
       "brand": "Nutricost",
@@ -47,13 +47,13 @@
       "servings": 69,
       "source": "iHerb Korea (20% 쿠폰가정가; 오늘 크리스마스세일 23% 배너 미노출)",
       "url": "https://kr.iherb.com/pr/nutricost-whey-protein-concentrate-unflavored-5-lb-2-268-g/140220",
-      "lastSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-20",
       "lastSeenPrice25g": 2383,
       "lastSeenFinalPrice": 164406,
       "lastAlertedDate": "2026-12-09",
       "lastAlertedPrice25g": 1216,
       "certification": "없음 — third-party tested/GMP/Non-GMO/Gluten-free만 명시, Informed-Sport/NSF 배지는 정적 템플릿 팝업만 존재해 실제 부착 여부 판별 불가",
-      "note": "[12-19] iHerb Korea(Playwright) 무맛 5lb 정가 205,508원(전일 203,632, 69회·25g, 재고있음) → 20%쿠폰가정 164,406원 🔴. '영양제 전 품목 20%OFF' 배너 있으나 프로틴 적용 여부 미확인 = 25g당 2383원(전일 2,361). 알림 없음 || 이전: [12-18] iHerb Korea(Playwright) 무맛 5lb 정가 203,632원(전일 201,531, 69회·25g, 재고있음) → 20%쿠폰가정 162,906원 🔴. DEC26NC 코드는 크레아틴 등만 표시, 프로틴 미적용 = 25g당 2361원(전일 2,337). 알림 없음"
+      "note": "[12-20] iHerb Korea(Playwright) 무맛 5lb 정가 205,508원(동일, 69회·25g, 재고있음) → 20%쿠폰가정 164,406원 🔴. DEC26NC/DECSUP20 코드는 프로틴 미적용 표시 = 25g당 2383원(전일 2,383). 알림 없음 || 이전: [12-19] iHerb Korea(Playwright) 무맛 5lb 정가 205,508원(전일 203,632, 69회·25g, 재고있음) → 20%쿠폰가정 164,406원 🔴. '영양제 전 품목 20%OFF' 배너 있으나 프로틴 적용 여부 미확인 = 25g당 2383원(전일 2,361). 알림 없음"
     },
     "myprotein-impact-whey-5kg-unflavored": {
       "brand": "MyProtein",
@@ -65,13 +65,13 @@
       "servings": 90,
       "source": "MyProtein Korea 공식몰 장바구니 실측 + MP35 코드 (26.12.15)",
       "url": "https://www.myprotein.co.kr/p/sports-nutrition/impact-whey-protein-powder/10530943/?variation=10531012",
-      "lastSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-20",
       "lastSeenPrice25g": 1773,
       "lastSeenFinalPrice": 146835,
       "lastAlertedDate": "2026-11-28",
       "lastAlertedPrice25g": 976,
       "certification": "Informed Choice",
-      "note": "[12-19] 공식몰(Playwright) MP35 배너 유효. 2.7kg(90회·23g) 무맛 페이지가 225,900(동일)×0.65=146,835원(계산치, 장바구니 미실측 — 실가 더 저렴할 수 있음) 🔴. 1KG 110,900은 g당 불리, 5kg 미노출 = 25g당 1773원(전일 1,773). 알림 없음 || 이전: [12-18] 공식몰(Playwright) MP35 배너 유효. 2.7KG(90회·23g) 무맛 페이지가 225,900(동일)×0.65=146,835원(계산치, 장바구니 미실측 — 실가 더 저렴할 수 있음) 🔴. 1KG 110,900은 g당 불리, 5kg 미노출 = 25g당 1773원(전일 1,773). 알림 없음"
+      "note": "[12-20] 공식몰(Playwright, ld+json) MP35 배너 유효. 2.7kg(90회·23g) 무맛 225,900(동일, 재고있음)×0.65=146,835원(계산치, 장바구니 미실측 — 실가 더 저렴할 수 있음) 🔴. 1KG 110,900은 g당 불리, 5kg 미노출 = 25g당 1773원(전일 1,773). 알림 없음 || 이전: [12-19] 공식몰(Playwright) MP35 배너 유효. 2.7kg(90회·23g) 무맛 페이지가 225,900(동일)×0.65=146,835원(계산치, 장바구니 미실측 — 실가 더 저렴할 수 있음) 🔴. 1KG 110,900은 g당 불리, 5kg 미노출 = 25g당 1773원(전일 1,773). 알림 없음"
     },
     "optimum-nutrition-goldstandard-whey-5lb-extrememilkchoc": {
       "brand": "Optimum Nutrition",
@@ -81,15 +81,15 @@
       "servingPowderG": 31,
       "servingProteinG": 24,
       "servings": 73,
-      "source": "쿠팡(cowlr.kr 26.12.19)",
+      "source": "쿠팡(cowlr.kr 26.12.20)",
       "url": "https://www.cowlr.kr/protein/15",
-      "lastSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-20",
       "lastSeenPrice25g": 1884,
-      "lastSeenFinalPrice": 132030,
+      "lastSeenFinalPrice": 132020,
       "lastAlertedDate": null,
       "lastAlertedPrice25g": null,
       "certification": "Informed-Choice(choice.wetestyoutrust.com 등재 재확인) + Banned Substance Tested(공식몰 '금지 성분 테스트 완료' 문구 확인)",
-      "note": "[12-19] cowlr 쿠팡: 화이트초콜릿 5lb는 12-15부터 품절(전일 1,709는 품절 전 마지막가였음). 오늘 5lb 최저가 맛 초콜릿몰트 2.27kg 132,030원(73회·24g) 🔴. 4.61kg 더블리치 251,970원(149회 가정)≈1,761원으로 대용량이 g당 근소하게 유리, 쿠키앤크림 2.27kg 134,980원, 907g 쿠키앤크림 60,350원=2,328원 → 소용량 불리 = 25g당 1884원(전일 1,709). 알림 없음 || 이전: [12-18] cowlr 12-18 쿠팡 화이트초콜릿 2.27kg 119,750원 — 오늘 5lb 최저가 맛(73회·24g 가정, cowlr에 회분수 미표시) 🔴. 초콜릿몰트 137,690원=1,965원, 쿠키앤크림 139,350원(68회)=2,135원, 4.54kg 더블리치 262,750원(149회)=1,837원, 907g 쿠키앤크림 60,350원=2,328원 → 5lb 화이트초콜릿이 g당 최저 = 25g당 1709원(전일 1,967). 알림 없음"
+      "note": "[12-20] cowlr 쿠팡: 화이트초콜릿 5lb 12-15부터 품절 지속. 5lb 최저가 맛 초콜릿몰트 2.27kg 132,020원(73회·24g) 🔴. 4.61kg 더블리치 251,990원(149회 가정)≈1,762원으로 대용량이 g당 근소 유리(여전히 🔴), 907g 쿠키앤크림 60,350원=2,328원 → 소용량 불리 = 25g당 1884원(전일 1,884). 알림 없음 || 이전: [12-19] cowlr 쿠팡: 화이트초콜릿 5lb는 12-15부터 품절(전일 1,709는 품절 전 마지막가였음). 오늘 5lb 최저가 맛 초콜릿몰트 2.27kg 132,030원(73회·24g) 🔴. 4.61kg 더블리치 251,970원(149회 가정)≈1,761원으로 대용량이 g당 근소하게 유리, 쿠키앤크림 2.27kg 134,980원, 907g 쿠키앤크림 60,350원=2,328원 → 소용량 불리 = 25g당 1884원(전일 1,709). 알림 없음"
     },
     "optimum-nutrition-goldstandard-isolate-3lb-chocolatebliss": {
       "brand": "Optimum Nutrition",
@@ -101,13 +101,13 @@
       "servings": 44,
       "source": "iHerb Korea (20% 쿠폰가정가; 오늘 크리스마스세일 23% 배너 미노출)",
       "url": "https://kr.iherb.com/pr/optimum-nutrition-gold-standard-100-isolate-chocolate-bliss-3-lb-1-36-kg/85064",
-      "lastSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-20",
       "lastSeenPrice25g": 2524,
       "lastSeenFinalPrice": 111060,
       "lastAlertedDate": null,
       "lastAlertedPrice25g": null,
       "certification": "Banned Substance Tested(공식몰 '금지 성분 테스트 완료' 문구 확인) + Informed-Choice 등재(choice.wetestyoutrust.com) — 인증 만료 가능성 안내 문구 있어 불확실, 추가 확인 필요",
-      "note": "[12-19] iHerb Korea(Playwright) 초콜릿블리스 1.36kg 정가 138,825원(전일 137,558, 44회·25g, 재고있음) → 20%쿠폰가정 111,060원 🔴 = 25g당 2524원(전일 2,501). 알림 없음 || 이전: [12-18] iHerb Korea(Playwright) 초콜릿블리스 1.36kg 정가 137,558원(전일 136,139, 44회·25g, 재고있음) → 20%쿠폰가정 110,046원 🔴 = 25g당 2501원(전일 2,475). 알림 없음"
+      "note": "[12-20] iHerb Korea(Playwright) 초콜릿블리스 1.36kg 정가 138,825원(동일, 44회·25g, 재고있음) → 20%쿠폰가정 111,060원 🔴 = 25g당 2524원(전일 2,524). 알림 없음 || 이전: [12-19] iHerb Korea(Playwright) 초콜릿블리스 1.36kg 정가 138,825원(전일 137,558, 44회·25g, 재고있음) → 20%쿠폰가정 111,060원 🔴 = 25g당 2524원(전일 2,501). 알림 없음"
     },
     "myprotein-impact-whey-isolate-900g-unflavored": {
       "brand": "MyProtein",
@@ -119,13 +119,13 @@
       "servings": 90,
       "source": "MyProtein Korea 공식몰 장바구니 실측 + MP35 코드 (26.12.16)",
       "url": "https://www.myprotein.co.kr/p/sports-nutrition/impact-whey-isolate/10530911/",
-      "lastSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-20",
       "lastSeenPrice25g": 2031,
       "lastSeenFinalPrice": 175435,
       "lastAlertedDate": null,
       "lastAlertedPrice25g": null,
       "certification": "Informed Choice",
-      "note": "[12-19] 공식몰(Playwright) 2700g(90회·24g) 초콜렛 스무스 페이지가 269,900(동일)×0.65(MP35)=175,435원(계산치, 장바구니 미실측) 🔴. 무맛 미판매 = 25g당 2031원(전일 2,031). 알림 없음 || 이전: [12-18] 공식몰(Playwright) 2700g(90회·24g) 초콜렛 스무스 페이지가 269,900(동일)×0.65(MP35)=175,435원(계산치, 장바구니 미실측) 🔴. 무맛 미판매 = 25g당 2031원(전일 2,031). 알림 없음"
+      "note": "[12-20] 공식몰(Playwright, ld+json) 2700g(90회·24g) 초콜렛 스무스 269,900(동일, 재고있음)×0.65(MP35)=175,435원(계산치, 장바구니 미실측) 🔴. 무맛 미판매, 다른 사이즈 미노출 = 25g당 2031원(전일 2,031). 알림 없음 || 이전: [12-19] 공식몰(Playwright) 2700g(90회·24g) 초콜렛 스무스 페이지가 269,900(동일)×0.65(MP35)=175,435원(계산치, 장바구니 미실측) 🔴. 무맛 미판매 = 25g당 2031원(전일 2,031). 알림 없음"
     },
     "nutricost-wpi-5lb-unflavored": {
       "brand": "Nutricost",
@@ -137,13 +137,13 @@
       "servings": 65,
       "source": "iHerb Korea (20% 쿠폰가정가; 오늘 크리스마스세일 23% 배너 미노출)",
       "url": "https://kr.iherb.com/pr/nutricost-whey-protein-isolate-unflavored-5-lb-2-268-g/145297",
-      "lastSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-20",
       "lastSeenPrice25g": 1610,
       "lastSeenFinalPrice": 125577,
       "lastAlertedDate": "2026-11-11",
       "lastAlertedPrice25g": 1269,
       "certification": "없음 — third-party tested/GMP/Non-GMO/Gluten-free만 명시, Informed-Sport/NSF 배지는 정적 템플릿 팝업만 존재해 실제 부착 여부 판별 불가",
-      "note": "[12-19] iHerb Korea(Playwright) 무맛 5lb 정가 156,971원(전일 155,538, 65회·30g, 재고있음) → 20%쿠폰가정 125,577원 🟠. 907g 92,081원은 g당 불리 = 25g당 1610원(전일 1,595). 알림 없음 || 이전: [12-18] iHerb Korea(Playwright) 무맛 5lb 정가 155,538원(전일 153,934, 65회·30g, 재고있음) → 20%쿠폰가정 124,430원 🟠 = 25g당 1595원(전일 1,579). 알림 없음"
+      "note": "[12-20] iHerb Korea(Playwright) 무맛 5lb 정가 156,971원(동일, 65회·30g, 재고있음) → 20%쿠폰가정 125,577원 🟠. 907g 92,081원은 g당 불리 = 25g당 1610원(전일 1,610). 알림 없음 || 이전: [12-19] iHerb Korea(Playwright) 무맛 5lb 정가 156,971원(전일 155,538, 65회·30g, 재고있음) → 20%쿠폰가정 125,577원 🟠. 907g 92,081원은 g당 불리 = 25g당 1610원(전일 1,595). 알림 없음"
     },
     "now-foods-wpc-5lb-unflavored": {
       "brand": "NOW Foods",
@@ -155,13 +155,13 @@
       "servings": 69,
       "source": "iHerb Korea (20% 쿠폰가정가; 오늘 크리스마스세일 23% 배너 미노출)",
       "url": "https://kr.iherb.com/pr/now-foods-sports-whey-protein-concentrate-protein-powder-unflavored-5-lbs-2268-g/58451",
-      "lastSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-20",
       "lastSeenPrice25g": 1695,
       "lastSeenFinalPrice": 112298,
       "lastAlertedDate": null,
       "lastAlertedPrice25g": null,
       "certification": "Informed Sport(iHerb 상품페이지에 \"Informed Sport - Trusted by Sport 인증\" 표시 확인) + GMP",
-      "note": "[12-19] iHerb Korea(Playwright) 무맛 5lb 정가 140,373원(전일 139,092, 69회·24g, 재고있음, Informed Sport 표시) → 20%쿠폰가정 112,298원 🔴. 680g 45,445원은 g당 불리 = 25g당 1695원(전일 1,680). 알림 없음 || 이전: [12-18] iHerb Korea(Playwright) 무맛 5lb 정가 139,092원(전일 137,657, 69회·24g, 재고있음) → 20%쿠폰가정 111,274원 🔴. 680g 45,031원은 g당 불리 = 25g당 1680원(전일 1,663). 알림 없음"
+      "note": "[12-20] iHerb Korea(Playwright) 무맛 5lb 정가 140,373원(동일, 69회·24g, 재고있음, Informed Sport 표시) → 20%쿠폰가정 112,298원 🔴. 680g 45,445원은 g당 불리 = 25g당 1695원(전일 1,695). 알림 없음 || 이전: [12-19] iHerb Korea(Playwright) 무맛 5lb 정가 140,373원(전일 139,092, 69회·24g, 재고있음, Informed Sport 표시) → 20%쿠폰가정 112,298원 🔴. 680g 45,445원은 g당 불리 = 25g당 1695원(전일 1,680). 알림 없음"
     },
     "dymatize-iso100-wpiblend-2.3kg-vanillachocpb": {
       "brand": "Dymatize",
@@ -171,15 +171,15 @@
       "servingPowderG": 30,
       "servingProteinG": 25,
       "servings": 76,
-      "source": "쿠팡(cowlr.kr 26.12.12 08:36)",
+      "source": "쿠팡(cowlr.kr 26.12.20 08:44)",
       "url": "https://www.cowlr.kr/protein/130",
-      "lastSeenDate": "2026-12-19",
+      "lastSeenDate": "2026-12-20",
       "lastSeenPrice25g": 1877,
-      "lastSeenFinalPrice": 142620,
+      "lastSeenFinalPrice": 142660,
       "lastAlertedDate": null,
       "lastAlertedPrice25g": null,
       "certification": "Informed-Choice(Trusted by Sport, LGC 검사) — choice.wetestyoutrust.com 등재 이력 확인(오늘은 상품페이지 자체에 배지 미표시, 레지스트리 재조회는 안 함)",
-      "note": "[12-19] cowlr 12-19 08:56 쿠팡 쿠키앤크림 2.3kg 142,620원(76회·25g) 🔴 = 25g당 1877원(전일 1,915). 알림 없음 || 이전: [12-18] cowlr 12-18 08:51 쿠팡 쿠키앤크림 2.3kg 145,520원(76회·25g) 🔴. 버스데이케잌 2.3kg 140,060원(회분수 미확인, 76회 가정시 1,843원)도 있으나 모두 🔴 = 25g당 1915원(전일 1,893). 알림 없음"
+      "note": "[12-20] cowlr 12-20 08:44 쿠팡 쿠키앤크림 2.3kg 142,660원(76회·25g) 🔴 = 25g당 1877원(전일 1,877). 알림 없음 || 이전: [12-19] cowlr 12-19 08:56 쿠팡 쿠키앤크림 2.3kg 142,620원(76회·25g) 🔴 = 25g당 1877원(전일 1,915). 알림 없음"
     },
     "californiagold-nutrition-wpi-5lb-unflavored": {
       "brand": "California Gold Nutrition",
